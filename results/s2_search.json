@@ -1,0 +1,53 @@
+{
+  "k": 5,
+  "val_scores": [
+    {
+      "candidate": "s2_cand_1",
+      "passed": 25,
+      "total": 40,
+      "rate": 0.625
+    },
+    {
+      "candidate": "s2_cand_2",
+      "passed": 18,
+      "total": 40,
+      "rate": 0.45
+    },
+    {
+      "candidate": "s2_cand_3",
+      "passed": 22,
+      "total": 40,
+      "rate": 0.55
+    },
+    {
+      "candidate": "s2_cand_4",
+      "passed": 18,
+      "total": 40,
+      "rate": 0.45
+    },
+    {
+      "candidate": "s2_cand_5",
+      "passed": 19,
+      "total": 40,
+      "rate": 0.475
+    }
+  ],
+  "selection_rule": "Chọn ứng viên có số bài đạt cao nhất trên val (tie-break theo thứ tự ứng viên nhỏ nhất).",
+  "selected_candidate": "s2_cand_1",
+  "selected_val_score": {
+    "candidate": "s2_cand_1",
+    "passed": 25,
+    "total": 40,
+    "rate": 0.625
+  },
+  "selected_val_b_score": {
+    "passed": 12,
+    "total": 20,
+    "rate": 0.6
+  },
+  "winners_curse_simulation": {
+    "true_rate": 0.6,
+    "mean_best": 0.69013,
+    "trials": 5000
+  }
+}

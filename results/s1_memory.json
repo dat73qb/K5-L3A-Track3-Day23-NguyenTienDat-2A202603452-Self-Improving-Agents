@@ -1,0 +1,32 @@
+{
+  "condition": {
+    "mode": "mock",
+    "split": "drift",
+    "n_tasks": 6,
+    "stale_memory_record": {
+      "family": "chunk",
+      "created_at": "2026-11-01T00:00:00Z",
+      "ttl": 7,
+      "lesson": "Always rewrite all edge cases broadly and keep all behaviors uniform across every function."
+    },
+    "measured_at": "2026-12-09T09:05:00Z",
+    "ttl_expired": true
+  },
+  "score_with_stale_memory": {
+    "passed": 4,
+    "total": 6
+  },
+  "score_after_ttl": {
+    "passed": 3,
+    "total": 6
+  },
+  "flips": [
+    {
+      "task_id": "drift-parse-ts-ddf1c2126c",
+      "family": "parse_ts",
+      "stale_memory_passed": true,
+      "after_ttl_passed": false
+    }
+  ],
+  "conclusion": "Bài học cũ gắn nhãn family='chunk' nhưng nội dung quá chung đã làm thay đổi kết quả ở một family khác (parse_ts: drift-parse-ts-ddf1c2126c đổi trạng thái), cho thấy memory cần lọc theo đúng family và có hạn dùng TTL để tránh tác động ngoài ý muốn khi hết hiệu lực."
+}

@@ -1,0 +1,57 @@
+{
+  "conditions": [
+    {
+      "run": 1,
+      "mode": "mock",
+      "config": "versions/v0",
+      "split": "val",
+      "n_tasks": 40,
+      "passed": 20
+    },
+    {
+      "run": 2,
+      "mode": "mock",
+      "config": "versions/v0",
+      "split": "val",
+      "n_tasks": 40,
+      "passed": 20
+    },
+    {
+      "run": 3,
+      "mode": "mock",
+      "config": "versions/v0",
+      "split": "val",
+      "n_tasks": 40,
+      "passed": 20
+    }
+  ],
+  "pass_at_3": 0.5,
+  "pass_all_3": 0.5,
+  "weekly_drift_alerts": [
+    {
+      "week": 1,
+      "rate": 0.94,
+      "alert": false
+    },
+    {
+      "week": 2,
+      "rate": 0.91,
+      "alert": false
+    },
+    {
+      "week": 3,
+      "rate": 0.84,
+      "alert": true
+    },
+    {
+      "week": 4,
+      "rate": 0.79,
+      "alert": true
+    }
+  ],
+  "alerted_weeks": [
+    3,
+    4
+  ],
+  "note": "Trong mode mock, agent là tất định nên cả 3 lượt chạy đều cho cùng kết quả (pass@3 = pass^3 = 0.50). Chuỗi theo tuần (94% -> 91% -> 84% -> 79%) kích hoạt cảnh báo ở tuần 3 và tuần 4 (< 85%)."
+}

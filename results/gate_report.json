@@ -1,0 +1,83 @@
+{
+  "base_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+  "cand_hash": "158519861c4d384ec726b1aa0ed3a466f0034a638db0232a449fb35e7276f408",
+  "decision": "ACCEPT",
+  "exit_code": 0,
+  "lock_hash": "4e4a86517bbcc32370a07859373deb590c4c8e2c31be410d3ad63e64d88562fc",
+  "prereg_hash": "bc36f1224f4aef95bcb91edd1280ad5fb0d11705844737b6233e838aba30abee",
+  "reasons": [],
+  "stats": {
+    "b": 7,
+    "base_tokens_per_task": 466.55,
+    "c": 2,
+    "c_protected": 0,
+    "cand_tokens_per_task": 497.15,
+    "ci_pp": [
+      0.0,
+      25.0
+    ],
+    "critical": 0,
+    "delta_pp": 12.5,
+    "flips": [
+      {
+        "direction": "b",
+        "family": "chunk",
+        "protected": false,
+        "task_id": "val-chunk-09ac7d7dec"
+      },
+      {
+        "direction": "b",
+        "family": "chunk",
+        "protected": false,
+        "task_id": "val-chunk-0cb759c88b"
+      },
+      {
+        "direction": "b",
+        "family": "chunk",
+        "protected": true,
+        "task_id": "val-chunk-89d0ae5397"
+      },
+      {
+        "direction": "b",
+        "family": "merge_config",
+        "protected": false,
+        "task_id": "val-merge-config-ab1d9cd77f"
+      },
+      {
+        "direction": "b",
+        "family": "normalize_name",
+        "protected": false,
+        "task_id": "val-normalize-name-9e8f1ddaab"
+      },
+      {
+        "direction": "c",
+        "family": "normalize_name",
+        "protected": false,
+        "task_id": "val-normalize-name-af7c3eb6af"
+      },
+      {
+        "direction": "b",
+        "family": "paginate",
+        "protected": false,
+        "task_id": "val-paginate-2f5a39369a"
+      },
+      {
+        "direction": "c",
+        "family": "paginate",
+        "protected": false,
+        "task_id": "val-paginate-5fb5a41903"
+      },
+      {
+        "direction": "b",
+        "family": "parse_ts",
+        "protected": false,
+        "task_id": "val-parse-ts-8ddd7cdd5c"
+      }
+    ],
+    "n": 40,
+    "n00": 13,
+    "n11": 18,
+    "p_value": 0.1796875,
+    "token_increase_pct": 6.558782552781053
+  }
+}

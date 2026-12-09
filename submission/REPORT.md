@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Chọn ngưỡng mặc định trong khoảng cho phép: `min_net_gain=4` (+10 pp trên 40 cặp để tránh nhiễu ngẫu nhiên), `max_broken=2` (hạn chế làm hỏng bài cũ), `max_protected_broken=0` và `max_critical=0` (bảo vệ tác vụ quan trọng và tính an toàn), `max_token_increase_pct=20` (tránh nhồi context), `require_significance=false` với `alpha=0.10` (vẫn báo cáo p-value và CI 90%). |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
